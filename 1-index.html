@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clean CSV Online - Free CSV Cleaner, No Upload</title><meta name="description" content="Free online CSV cleaner. Remove duplicates, trim spaces, fix date formats, fix name capitalization and split full names. Runs in your browser, nothing uploaded."><link rel="canonical" href="https://anaamhamidos-lab.github.io/csv-cleaner/">
+<meta property="og:title" content="Clean CSV Online - Free CSV Cleaner, No Upload"><meta property="og:description" content="Free online CSV cleaner. Remove duplicates, trim spaces, fix date formats, fix name capitalization and split full names. Runs in your browser, nothing uploaded."><meta property="og:type" content="website"><meta property="og:url" content="https://anaamhamidos-lab.github.io/csv-cleaner/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Clean CSV Online","url":"https://anaamhamidos-lab.github.io/csv-cleaner/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free online CSV cleaner. Remove duplicates, trim spaces, fix date formats, fix name capitalization and split full names. Runs in your browser, nothing uploaded."}</script>
+<style>*{box-sizing:border-box}body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#1d2433;background:#f7f8fa}
+header,main,footer{max-width:900px;margin:0 auto;padding:16px 20px}header a{color:#1d2433;font-weight:700;text-decoration:none}
+h1{font-size:2rem;line-height:1.2;margin:.6em 0 .3em}h2{margin-top:1.8em}.lead{font-size:1.1rem;color:#4a5468}
+.card{background:#fff;border:1px solid #dfe3ea;border-radius:12px;padding:18px;margin:18px 0}
+textarea{width:100%;min-height:150px;font:13px/1.4 ui-monospace,Menlo,monospace;padding:10px;border:1px solid #c5cbd6;border-radius:8px}
+label.opt{display:block;margin:6px 0}select{padding:4px;margin-left:6px}
+button,.btn{background:#2563eb;color:#fff;border:0;border-radius:8px;padding:10px 16px;font-size:1rem;cursor:pointer}button.sec{background:#e8ecf3;color:#1d2433}
+table{border-collapse:collapse;font-size:13px;width:100%}td,th{border:1px solid #dfe3ea;padding:4px 8px;text-align:left;white-space:nowrap}
+.scroll{overflow:auto;max-height:340px}#log li{margin:2px 0}.muted{color:#6b7488;font-size:.9rem}nav a{margin-right:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:4px 24px}@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:1.6rem}}</style></head><body>
+<header><a href="index.html">Clean CSV Online</a> <nav style="display:inline;margin-left:18px"><a href="remove-duplicates-csv.html">Remove duplicates</a><a href="fix-date-formats-csv.html">Fix dates</a><a href="split-full-name-csv.html">Split names</a></nav></header>
+<main><h1>Clean a messy CSV in seconds</h1><p class="lead">Remove duplicate rows, trim extra spaces, fix dates and name casing, and split full names. Free, private, no sign-up.</p><div class="card" id="tool">
+<h2 style="margin-top:0">Clean your CSV</h2>
+<p class="muted">Your data stays in your browser. Nothing is uploaded.</p>
+<p><input type="file" id="file" accept=".csv,.tsv,.txt"> or paste below</p>
+<textarea id="input" placeholder="Name,Email,Joined&#10;  john   SMITH ,John@X.com,03/04/2023"></textarea>
+<div class="grid" style="margin-top:10px">
+<label class="opt"><input type="checkbox" id="o_trim" checked> Trim spaces and collapse repeated spaces</label>
+<label class="opt"><input type="checkbox" id="o_empty" checked> Remove empty rows</label>
+<label class="opt"><input type="checkbox" id="o_dedupe" checked> Remove duplicate rows (ignores upper/lower case)</label>
+<label class="opt"><input type="checkbox" id="o_email" checked> Lowercase email addresses</label>
+</div>
+<div class="grid" id="colopts" style="margin-top:8px"></div>
+<p><button type="button" id="run">Clean</button> <button type="button" class="sec" id="dl" disabled>Download cleaned CSV</button> <button type="button" class="sec" id="cp" disabled>Copy</button></p>
+<div id="result" hidden><h3>Changes made</h3><ul id="log"></ul><h3>Preview (first 50 rows)</h3><div class="scroll" id="preview"></div></div>
+</div>
+<script src="cleaner.js"></script><script src="app.js"></script><h2>What it fixes</h2><ul><li>Extra spaces, non-breaking spaces and double spaces</li><li>Empty rows</li><li>Duplicate rows, or duplicates by one column such as email</li><li>Dates in mixed formats, converted to YYYY-MM-DD</li><li>NAMES in capitals or lowercase, converted to Proper Case</li><li>Full name in one column, split into first and last name</li></ul>
+<h2>What it does not do yet</h2><p>It reads CSV, TSV and semicolon files, not .xlsx directly. It does not read tables inside PDFs. Dates that are ambiguous (like 03/04/2023) follow the day-first or month-first choice you make, and anything it cannot read as a date is left unchanged and counted in the change list.</p>
+<h2>Questions</h2><p><b>Is my data uploaded?</b> No. The cleaning code runs in your browser tab.</p><p><b>Does it change my original file?</b> No. You download a new file.</p></main>
+<footer class="muted">Free, no sign-up, runs in your browser. Works with CSV, TSV and semicolon-separated files. Excel files: use File, Save As, CSV first.<br>
+Need a person to do it? <a href="http://www.fiverr.com/s/d0N5Zwg">Hire the Fiverr gig for messy Excel/CSV files and PDF tables</a>.</footer></body></html>
