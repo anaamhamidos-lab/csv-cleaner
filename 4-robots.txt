@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://anaamhamidos-lab.github.io/csv-cleaner/sitemap.xml
